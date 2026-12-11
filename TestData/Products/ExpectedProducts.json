@@ -1,0 +1,12 @@
+{
+  "iphone13Pro": {
+    "id": 123,
+    "title": "iPhone 13 Pro",
+    "price": 1099.99
+  },
+  "fifteenthProduct": {
+    "id": 15,
+    "title": "Wooden Bathroom Sink With Mirror",
+    "price": 799.99
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "firstName": "Taylor",
+  "lastName": "Reed",
+  "age": 32,
+  "gender": "female",
+  "hair": {
+    "color": "Auburn",
+    "type": "Wavy"
+  },
+  "address": {
+    "address": "10 Example Road",
+    "city": "Bristol",
+    "state": "Somerset",
+    "stateCode": "SOM",
+    "postalCode": "BS1 4ST",
+    "coordinates": {
+      "lat": 51.4545,
+      "lng": -2.5879
+    },
+    "country": "United Kingdom"
+  }
+}

@@ -1,0 +1,8 @@
+*.feature.cs
+**/bin/
+**/obj/
+**/TestResults/
+.vs/
+*.user
+*.suo
+*.trx
